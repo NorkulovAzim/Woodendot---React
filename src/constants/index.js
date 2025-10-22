@@ -16,7 +16,7 @@ import Alada from "../assets/alada.svg";
 
 import Alba from "../assets/albaImg.svg";
 
-import BrandsAlba from "../assets/BrandsAlba.svg";
+import BrandsAlba from "../assets/brandsAlba.svg";
 
 import BateaImg from "../assets/BateaImg.svg";
 
